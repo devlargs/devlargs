@@ -1,5 +1,5 @@
 <h1><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"/> Hi there! Nice to see you.</h1>
-<p>Welcome </br> I'm Largs. I am a Software Engineer. I'm a passionate developer experienced in building clean and intuitive web applications with ReactJS and NestJS, dedicated to constantly expanding skills and collaborating effectively with creative teams.</p>
+I'm Largs. <br />I am a Software Engineer. <br />I'm a passionate developer experienced in building clean and intuitive web applications with ReactJS and NestJS, dedicated to constantly expanding skills and collaborating effectively with creative teams.</p>
 
 ---
 
@@ -34,6 +34,10 @@
   <img alt="NPM" src="https://img.shields.io/badge/-NPM-CB3837?style=flat-square&logo=npm&logoColor=white" />
   <img alt="Prettier" src="https://img.shields.io/badge/-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=white" />
 </p>
+
+---
+[![committers.top badge](https://user-badge.committers.top/philippines/devlargs.svg)](https://user-badge.committers.top/philippines/devlargs)
+![Profile Views](https://komarev.com/ghpvc/?username=devlargs&label=Profile%20Views&color=565f89&style=flat)
 
 ---
 
